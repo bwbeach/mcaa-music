@@ -1,211 +1,132 @@
 {
-  "'Twas in the Moon of Wintertime": {
-    "alto1": "TwasintheMoonofWintertimeSATBAlto1PredominantTimothyCTakach.mp3",
-    "alto2": "TwasintheMoonofWintertimeSATBAlto2PredominantTimothyCTakach.mp3",
-    "balancedvoices": "TwasintheMoonofWintertimeSATBBalancedVoicesTimothyCTakach.mp3",
-    "bass1": "TwasintheMoonofWintertimeSATBBassPredominantTimothyCTakach.mp3",
-    "bass2": "TwasintheMoonofWintertimeSATBBassPredominantTimothyCTakach.mp3",
-    "soprano1": "TwasintheMoonofWintertimeSATBSopranoPredominantTimothyCTakach.mp3",
-    "soprano2": "TwasintheMoonofWintertimeSATBSopranoPredominantTimothyCTakach.mp3",
-    "tenor1": "TwasintheMoonofWintertimeSATBTenor1PredominantTimothyCTakach.mp3",
-    "tenor2": "TwasintheMoonofWintertimeSATBTenor2PredominantTimothyCTakach.mp3"
+  "Breath1_WealthEnoughForMe": {
+    "alto1": "Breath1WealthEnoughForMeAlt1Dom.mp3",
+    "alto2": "Breath1WealthEnoughForMeAlt2Dom.mp3",
+    "balancedvoices": "Breath1WealthEnoughForMeBal.mp3",
+    "bass1": "Breath1WealthEnoughForMeBas1Dom.mp3",
+    "bass2": "Breath1WealthEnoughForMeBas2Dom.mp3",
+    "soprano1": "Breath1WealthEnoughForMeSop1Dom.mp3",
+    "soprano2": "Breath1WealthEnoughForMeSop2Dom.mp3",
+    "tenor1": "Breath1WealthEnoughForMeTenDom.mp3",
+    "tenor2": "Breath1WealthEnoughForMeTenDom.mp3"
   },
-  "Angels From the Realms of Glory": {
-    "alto1": "AngelsFromtheRealmsofGlorySATBAlto1PredominantarrDanForrest.mp3",
-    "alto2": "AngelsFromtheRealmsofGlorySATBAlto2PredominantarrDanForrest.mp3",
-    "balancedvoices": "AngelsFromtheRealmsofGlorySATBBalancedVoicesarrDanForrest.mp3",
-    "bass1": "AngelsFromtheRealmsofGlorySATBBass1PredominantarrDanForrest.mp3",
-    "bass2": "AngelsFromtheRealmsofGlorySATBBass2PredominantarrDanForrest.mp3",
-    "soprano1": "AngelsFromtheRealmsofGlorySATBSoprano1PredominantarrDanForrest.mp3",
-    "soprano2": "AngelsFromtheRealmsofGlorySATBSoprano2PredominantarrDanForrest.mp3",
-    "tenor1": "AngelsFromtheRealmsofGlorySATBTenor1PredominantarrDanForrest.mp3",
-    "tenor2": "AngelsFromtheRealmsofGlorySATBTenor2PredominantarrDanForrest.mp3"
+  "Breath2_PeaceFlowsIntoMe": {
+    "alto1": "Breath2PeaceFlowsIntoMeAlt1Dom.mp3",
+    "alto2": "Breath2PeaceFlowsIntoMeAlt2Dom.mp3",
+    "balancedvoices": "Breath2PeaceFlowsIntoMeBal.mp3",
+    "bass1": "Breath2PeaceFlowsIntoMeBas1Dom.mp3",
+    "bass2": "Breath2PeaceFlowsIntoMeBas2Dom.mp3",
+    "soprano1": "Breath2PeaceFlowsIntoMeSop1Dom.mp3",
+    "soprano2": "Breath2PeaceFlowsIntoMeSop2Dom.mp3",
+    "tenor1": "Breath2PeaceFlowsIntoMeTen1Dom.mp3",
+    "tenor2": "Breath2PeaceFlowsIntoMeTen2Dom.mp3"
   },
-  "Coventry Carol": {
-    "alto1": "CoventryCarolSSAATTBBAlto1PredominantarrOlaGjeilo.mp3",
-    "alto2": "CoventryCarolSSAATTBBAlto2PredominantarrOlaGjeilo.mp3",
-    "balancedvoices": "CoventryCarolSSAATTBBBalancedVoicesarrOlaGjeilo.mp3",
-    "bass1": "CoventryCarolSSAATTBBBass1PredominantarrOlaGjeilo.mp3",
-    "bass2": "CoventryCarolSSAATTBBBass2PredominantarrOlaGjeilo.mp3",
-    "soprano1": "CoventryCarolSSAATTBBSoprano1PredominantarrOlaGjeilo.mp3",
-    "soprano2": "CoventryCarolSSAATTBBSoprano2PredominantarrOlaGjeilo.mp3",
-    "tenor1": "CoventryCarolSSAATTBBTenor1PredominantarrOlaGjeilo.mp3",
-    "tenor2": "CoventryCarolSSAATTBBTenor2PredominantarrOlaGjeilo.mp3"
+  "Breath3_WhoGaveMySoulToMe": {
+    "balancedvoices": "Breath3WhoGaveMySoulToMeBal.mp3",
+    "bass1": "Breath3WhoGaveMySoulToMeBas1Dom.mp3",
+    "bass2": "Breath3WhoGaveMySoulToMeBas2Dom.mp3",
+    "tenor1": "Breath3WhoGaveMySoulToMeTen1Dom.mp3",
+    "tenor2": "Breath3WhoGaveMySoulToMeTen2Dom.mp3"
   },
-  "DJ Play a Christmas Song": {
-    "alto1": "DJPlayaChristmasSongSATBAltoPredominantarrAlanBillingsley.mp3",
-    "alto2": "DJPlayaChristmasSongSATBAltoPredominantarrAlanBillingsley.mp3",
-    "balancedvoices": "DJPlayaChristmasSongSATBBalancedVoicesarrAlanBillingsley.mp3",
-    "bass1": "DJPlayaChristmasSongSATBBassPredominantarrAlanBillingsley.mp3",
-    "bass2": "DJPlayaChristmasSongSATBBassPredominantarrAlanBillingsley.mp3",
-    "soprano1": "DJPlayaChristmasSongSATBSopranoPredominantarrAlanBillingsley.mp3",
-    "soprano2": "DJPlayaChristmasSongSATBSopranoPredominantarrAlanBillingsley.mp3",
-    "tenor1": "DJPlayaChristmasSongSATBTenorPredominantarrAlanBillingsley.mp3",
-    "tenor2": "DJPlayaChristmasSongSATBTenorPredominantarrAlanBillingsley.mp3"
+  "Breath4_ForYouIAmStill": {
+    "alto1": "Breath4ForYouIAmStillAlt1Dom.mp3",
+    "alto2": "Breath4ForYouIAmStillAlt2Dom.mp3",
+    "balancedvoices": "Breath4ForYouIAmStillBal.mp3",
+    "bass1": "Breath4ForYouIAmStillBas1Dom.mp3",
+    "bass2": "Breath4ForYouIAmStillBas2Dom.mp3",
+    "soprano1": "Breath4ForYouIAmStillSop1Dom.mp3",
+    "soprano2": "Breath4ForYouIAmStillSop2Dom.mp3",
+    "tenor1": "Breath4ForYouIAmStillTenDom.mp3",
+    "tenor2": "Breath4ForYouIAmStillTenDom.mp3"
   },
-  "In dulci jubilo": {
-    "alto1": "IndulcijubiloSSAATBBAlto1PredominantMatthewCulloton.mp3",
-    "alto2": "IndulcijubiloSSAATBBAlto2PredominantMatthewCulloton.mp3",
-    "balancedvoices": "IndulcijubiloSSAATBBBalancedVoicesMatthewCulloton.mp3",
-    "bass1": "IndulcijubiloSSAATBBBass1PredominantMatthewCulloton.mp3",
-    "bass2": "IndulcijubiloSSAATBBBass2PredominantMatthewCulloton.mp3",
-    "soprano1": "IndulcijubiloSSAATBBSoprano1PredominantMatthewCulloton.mp3",
-    "soprano2": "IndulcijubiloSSAATBBSoprano2PredominantMatthewCulloton.mp3",
-    "tenor1": "IndulcijubiloSSAATBBTenorPredominantMatthewCulloton.mp3",
-    "tenor2": "IndulcijubiloSSAATBBTenorPredominantMatthewCulloton.mp3"
+  "Breath5_SpendAllYouHaveOnLoveliness": {
+    "alto1": "Breath5SpendAllYouHaveOnLovelinessAlt1Dom.mp3",
+    "alto2": "Breath5SpendAllYouHaveOnLovelinessAlt2Dom.mp3",
+    "balancedvoices": "Breath5SpendAllYouHaveOnLovelinessBal.mp3",
+    "soprano1": "Breath5SpendAllYouHaveOnLovelinessSop1Dom.mp3",
+    "soprano2": "Breath5SpendAllYouHaveOnLovelinessSop2Dom.mp3"
   },
-  "Jingle ALLLL the Ways (Variations on Jingle Bells)": {
-    "alto1": "JingleALLLLtheWaysVariationsonJingleBellsSATBAltoPredominantArrAdamandMattPodd.mp3",
-    "alto2": "JingleALLLLtheWaysVariationsonJingleBellsSATBAltoPredominantArrAdamandMattPodd.mp3",
-    "balancedvoices": "JingleALLLLtheWaysVariationsonJingleBellsSATBBalancedVoicesArrAdamandMattPodd.mp3",
-    "bass1": "JingleALLLLtheWaysVariationsonJingleBellsSATBBassPredominantArrAdamandMattPodd.mp3",
-    "bass2": "JingleALLLLtheWaysVariationsonJingleBellsSATBBassPredominantArrAdamandMattPodd.mp3",
-    "soprano1": "JingleALLLLtheWaysVariationsonJingleBellsSATBSoprano1PredominantArrAdamandMattPodd.mp3",
-    "soprano2": "JingleALLLLtheWaysVariationsonJingleBellsSATBSoprano2PredominantArrAdamandMattPodd.mp3",
-    "tenor1": "JingleALLLLtheWaysVariationsonJingleBellsSATBTenorPredominantArrAdamandMattPodd.mp3",
-    "tenor2": "JingleALLLLtheWaysVariationsonJingleBellsSATBTenorPredominantArrAdamandMattPodd.mp3"
+  "Breath6_AndIForYou": {
+    "alto1": "Breath6AndIForYouAltDom.mp3",
+    "alto2": "Breath6AndIForYouAltDom.mp3",
+    "balancedvoices": "Breath6AndIForYouBal.mp3",
+    "bass1": "Breath6AndIForYouBas1Dom.mp3",
+    "bass2": "Breath6AndIForYouBas2Dom.mp3",
+    "soprano1": "Breath6AndIForYouSop1Dom.mp3",
+    "soprano2": "Breath6AndIForYouSop2Dom.mp3",
+    "tenor1": "Breath6AndIForYouTenDom.mp3",
+    "tenor2": "Breath6AndIForYouTenDom.mp3"
   },
-  "Luminous Beings": {
-    "alto1": "LuminousBeingsSATBAltoPredominantTimothyCTakach.mp3",
-    "alto2": "LuminousBeingsSATBAltoPredominantTimothyCTakach.mp3",
-    "balancedvoices": "LuminousBeingsSATBBalancedVoicesTimothyCTakach.mp3",
-    "bass1": "LuminousBeingsSATBBass1PredominantTimothyCTakach.mp3",
-    "bass2": "LuminousBeingsSATBBass2PredominantTimothyCTakach.mp3",
-    "soprano1": "LuminousBeingsSATBSopranoPredominantTimothyCTakach.mp3",
-    "soprano2": "LuminousBeingsSATBSopranoPredominantTimothyCTakach.mp3",
-    "tenor1": "LuminousBeingsSATBTenorPredominantTimothyCTakach.mp3",
-    "tenor2": "LuminousBeingsSATBTenorPredominantTimothyCTakach.mp3"
+  "Breath7_LetMeLove": {
+    "alto1": "Breath7LetMeLoveAlt1Dom.mp3",
+    "alto2": "Breath7LetMeLoveAlt2Dom.mp3",
+    "balancedvoices": "Breath7LetMeLoveBal.mp3",
+    "bass1": "Breath7LetMeLoveBas1Dom.mp3",
+    "bass2": "Breath7LetMeLoveBas2Dom.mp3",
+    "soprano1": "Breath7LetMeLoveSop1Dom.mp3",
+    "soprano2": "Breath7LetMeLoveSop2Dom.mp3",
+    "tenor1": "Breath7LetMeLoveTenDom.mp3",
+    "tenor2": "Breath7LetMeLoveTenDom.mp3"
   },
-  "O Come, All Ye Faithful": {
-    "alto1": "OComeAllYeFaithfulSATBAltoPredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "alto2": "OComeAllYeFaithfulSATBAltoPredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "balancedvoices": "OComeAllYeFaithfulSATBBalancedVoicesarrPentatonixandBenBramandJacobNarverud.mp3",
-    "bass1": "OComeAllYeFaithfulSATBBass1PredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "bass2": "OComeAllYeFaithfulSATBBass2PredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "soprano1": "OComeAllYeFaithfulSATBSoprano1PredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "soprano2": "OComeAllYeFaithfulSATBSoprano2PredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "tenor1": "OComeAllYeFaithfulSATBTenor1PredominantarrPentatonixandBenBramandJacobNarverud.mp3",
-    "tenor2": "OComeAllYeFaithfulSATBTenor2PredominantarrPentatonixandBenBramandJacobNarverud.mp3"
+  "Frost1_TheRoadNotTaken": {
+    "alto1": "Frost1TheRoadNotTakenAltDom.mp3",
+    "alto2": "Frost1TheRoadNotTakenAltDom.mp3",
+    "balancedvoices": "Frost1TheRoadNotTakenBal.mp3",
+    "bass1": "Frost1TheRoadNotTakenBas1Dom.mp3",
+    "bass2": "Frost1TheRoadNotTakenBas2Dom.mp3",
+    "soprano1": "Frost1TheRoadNotTakenSopDom.mp3",
+    "soprano2": "Frost1TheRoadNotTakenSopDom.mp3",
+    "tenor1": "Frost1TheRoadNotTakenTenDom.mp3",
+    "tenor2": "Frost1TheRoadNotTakenTenDom.mp3"
   },
-  "People, Look East": {
-    "alto1": "PeopleLookEastSATBAlto1PredominantarrCraigCourtney.mp3",
-    "alto2": "PeopleLookEastSATBAlto2PredominantarrCraigCourtney.mp3",
-    "balancedvoices": "PeopleLookEastSATBBalancedVoicesarrCraigCourtney.mp3",
-    "bass1": "PeopleLookEastSATBBass1PredominantarrCraigCourtney.mp3",
-    "bass2": "PeopleLookEastSATBBass2PredominantarrCraigCourtney.mp3",
-    "soprano1": "PeopleLookEastSATBSoprano1PredominantarrCraigCourtney.mp3",
-    "soprano2": "PeopleLookEastSATBSoprano2PredominantarrCraigCourtney.mp3",
-    "tenor1": "PeopleLookEastSATBTenor1PredominantarrCraigCourtney.mp3",
-    "tenor2": "PeopleLookEastSATBTenor2PredominantarrCraigCourtney.mp3"
+  "Frost2_ThePasture": {
+    "balancedvoices": "Frost2ThePastureBal.mp3",
+    "bass1": "Frost2ThePastureBas1Dom.mp3",
+    "bass2": "Frost2ThePastureBas2Dom.mp3",
+    "tenor1": "Frost2ThePastureTen1Dom.mp3",
+    "tenor2": "Frost2ThePastureTen2Dom.mp3"
   },
-  "Red and Green": {
-    "alto1": "RedandGreenSATBAltoPredominantJoanSzymko.mp3",
-    "alto2": "RedandGreenSATBAltoPredominantJoanSzymko.mp3",
-    "balancedvoices": "RedandGreenSATBBalancedVoicesJoanSzymko.mp3",
-    "bass1": "RedandGreenSATBBass1PredominantJoanSzymko.mp3",
-    "bass2": "RedandGreenSATBBass2PredominantJoanSzymko.mp3",
-    "soprano1": "RedandGreenSATBSoprano1PredominantJoanSzymko.mp3",
-    "soprano2": "RedandGreenSATBSoprano2PredominantJoanSzymko.mp3",
-    "tenor1": "RedandGreenSATBTenor1PredominantJoanSzymko.mp3",
-    "tenor2": "RedandGreenSATBTenor2PredominantJoanSzymko.mp3"
+  "Frost3_ComeIn": {
+    "alto1": "Frost3ComeInAlt1Dom.mp3",
+    "alto2": "Frost3ComeInAlt2Dom.mp3",
+    "balancedvoices": "Frost3ComeInBal.mp3",
+    "soprano1": "Frost3ComeInSop1Dom.mp3",
+    "soprano2": "Frost3ComeInSop2Dom.mp3"
   },
-  "Resonet in Laudibus": {
-    "alto1": "ResonetinLaudibusSATBAlto1PredominantScottLogan.mp3",
-    "alto2": "ResonetinLaudibusSATBAlto2PredominantScottLogan.mp3",
-    "balancedvoices": "ResonetinLaudibusSATBBalancedVoicesScottLogan.mp3",
-    "bass1": "ResonetinLaudibusSATBBass1PredominantScottLogan.mp3",
-    "bass2": "ResonetinLaudibusSATBBass2PredominantScottLogan.mp3",
-    "soprano1": "ResonetinLaudibusSATBSoprano1PredominantScottLogan.mp3",
-    "soprano2": "ResonetinLaudibusSATBSoprano2PredominantScottLogan.mp3",
-    "tenor1": "ResonetinLaudibusSATBTenor1PredominantScottLogan.mp3",
-    "tenor2": "ResonetinLaudibusSATBTenor2PredominantScottLogan.mp3"
+  "Frost4_TheTelephone": {
+    "alto1": "Frost4TheTelephoneAltDom.mp3",
+    "alto2": "Frost4TheTelephoneAltDom.mp3",
+    "balancedvoices": "Frost4TheTelephoneBal.mp3",
+    "bass1": "Frost4TheTelephoneBas1Dom.mp3",
+    "bass2": "Frost4TheTelephoneBas2Dom.mp3",
+    "soprano1": "Frost4TheTelephoneSop1Dom.mp3",
+    "soprano2": "Frost4TheTelephoneSop2Dom.mp3",
+    "tenor1": "Frost4TheTelephoneTen1Dom.mp3",
+    "tenor2": "Frost4TheTelephoneTen2Dom.mp3"
   },
-  "Sing We Now of Christmas": {
-    "alto1": "SingWeNowofChristmasSATBAlto1PredominantarrKylePederson.mp3",
-    "alto2": "SingWeNowofChristmasSATBAlto2PredominantarrKylePederson.mp3",
-    "balancedvoices": "SingWeNowofChristmasSATBBalancedVoicesarrKylePederson.mp3",
-    "bass1": "SingWeNowofChristmasSATBBassPredominantarrKylePederson.mp3",
-    "bass2": "SingWeNowofChristmasSATBBassPredominantarrKylePederson.mp3",
-    "soprano1": "SingWeNowofChristmasSATBSoprano1PredominantarrKylePederson.mp3",
-    "soprano2": "SingWeNowofChristmasSATBSoprano2PredominantarrKylePederson.mp3",
-    "tenor1": "SingWeNowofChristmasSATBTenorPredominantarrKylePederson.mp3",
-    "tenor2": "SingWeNowofChristmasSATBTenorPredominantarrKylePederson.mp3"
+  "Frost5_AGirlsGarden": {
+    "alto1": "Frost5AGirlsGardenAlt1Dom.mp3",
+    "alto2": "Frost5AGirlsGardenAlt2Dom.mp3",
+    "balancedvoices": "Frost5AGirlsGardenBal.mp3",
+    "soprano1": "Frost5AGirlsGardenSopDom.mp3",
+    "soprano2": "Frost5AGirlsGardenSopDom.mp3"
   },
-  "Sleigh Ride": {
-    "alto1": "SleighRideSATBAltoPredominantarrAndyBeck.mp3",
-    "alto2": "SleighRideSATBAltoPredominantarrAndyBeck.mp3",
-    "balancedvoices": "SleighRideSATBBalancedVoicesarrAndyBeck.mp3",
-    "bass1": "SleighRideSATBBassPredominantarrAndyBeck.mp3",
-    "bass2": "SleighRideSATBBassPredominantarrAndyBeck.mp3",
-    "soprano1": "SleighRideSATBSopranoPredominantarrAndyBeck.mp3",
-    "soprano2": "SleighRideSATBSopranoPredominantarrAndyBeck.mp3",
-    "tenor1": "SleighRideSATBTenorPredominantarrAndyBeck.mp3",
-    "tenor2": "SleighRideSATBTenorPredominantarrAndyBeck.mp3"
+  "Frost6_StoppingByWoodsOnASnowyEvening": {
+    "balancedvoices": "Frost6StoppingByWoodsOnASnowyEveningBal.mp3",
+    "bass1": "Frost6StoppingByWoodsOnASnowyEveningBas1Dom.mp3",
+    "bass2": "Frost6StoppingByWoodsOnASnowyEveningBas2Dom.mp3",
+    "tenor1": "Frost6StoppingByWoodsOnASnowyEveningTenDom.mp3",
+    "tenor2": "Frost6StoppingByWoodsOnASnowyEveningTenDom.mp3"
   },
-  "Still, Still, Still": {
-    "alto1": "StillStillStillSATBAltoPredominantJoeyHoelscher.mp3",
-    "alto2": "StillStillStillSATBAltoPredominantJoeyHoelscher.mp3",
-    "balancedvoices": "StillStillStillSATBBalancedVoicesJoeyHoelscher.mp3",
-    "bass1": "StillStillStillSATBBass1PredominantJoeyHoelscher.mp3",
-    "bass2": "StillStillStillSATBBass2PredominantJoeyHoelscher.mp3",
-    "soprano1": "StillStillStillSATBSoprano1PredominantJoeyHoelscher.mp3",
-    "soprano2": "StillStillStillSATBSoprano2PredominantJoeyHoelscher.mp3",
-    "tenor1": "StillStillStillSATBTenor1PredominantJoeyHoelscher.mp3",
-    "tenor2": "StillStillStillSATBTenor2PredominantJoeyHoelscher.mp3"
-  },
-  "The Ditchling Carol": {
-    "alto1": "TheDitchlingCarolSATBAltoPredominantJDavidMoore.mp3",
-    "alto2": "TheDitchlingCarolSATBAltoPredominantJDavidMoore.mp3",
-    "balancedvoices": "TheDitchlingCarolSATBBalancedVoicesJDavidMoore.mp3",
-    "bass1": "TheDitchlingCarolSATBBass1PredominantJDavidMoore.mp3",
-    "bass2": "TheDitchlingCarolSATBBass2PredominantJDavidMoore.mp3",
-    "soprano1": "TheDitchlingCarolSATBSopranoPredominantJDavidMoore.mp3",
-    "soprano2": "TheDitchlingCarolSATBSopranoPredominantJDavidMoore.mp3",
-    "tenor1": "TheDitchlingCarolSATBTenorPredominantJDavidMoore.mp3",
-    "tenor2": "TheDitchlingCarolSATBTenorPredominantJDavidMoore.mp3"
-  },
-  "The First Noel": {
-    "alto1": "TheFirstNoelAlto1PredominantarrDanForrest.mp3",
-    "alto2": "TheFirstNoelAlto2PredominantarrDanForrest.mp3",
-    "balancedvoices": "TheFirstNoelBalancedVoicesarrDanForrest.mp3",
-    "bass1": "TheFirstNoelBassPredominantarrDanForrest.mp3",
-    "bass2": "TheFirstNoelBassPredominantarrDanForrest.mp3",
-    "soprano1": "TheFirstNoelSoprano1PredominantarrDanForrest.mp3",
-    "soprano2": "TheFirstNoelSoprano2PredominantarrDanForrest.mp3",
-    "tenor1": "TheFirstNoelTenorPredominantarrDanForrest.mp3",
-    "tenor2": "TheFirstNoelTenorPredominantarrDanForrest.mp3"
-  },
-  "We Are the Light": {
-    "alto1": "WeAretheLightSATBAlto1PredominantAndyBeck.mp3",
-    "alto2": "WeAretheLightSATBAlto2PredominantAndyBeck.mp3",
-    "balancedvoices": "WeAretheLightSATBBalancedVoicesAndyBeck.mp3",
-    "bass1": "WeAretheLightSATBBassPredominantAndyBeck.mp3",
-    "bass2": "WeAretheLightSATBBassPredominantAndyBeck.mp3",
-    "soprano1": "WeAretheLightSATBSoprano1PredominantAndyBeck.mp3",
-    "soprano2": "WeAretheLightSATBSoprano2PredominantAndyBeck.mp3",
-    "tenor1": "WeAretheLightSATBTenorPredominantAndyBeck.mp3",
-    "tenor2": "WeAretheLightSATBTenorPredominantAndyBeck.mp3"
-  },
-  "We Need a Little Christmas": {
-    "alto1": "WeNeedaLittleChristmasSATBAltoPredominantarrMarkHayes.mp3",
-    "alto2": "WeNeedaLittleChristmasSATBAltoPredominantarrMarkHayes.mp3",
-    "balancedvoices": "WeNeedaLittleChristmasSATBBalancedVoicesarrMarkHayes.mp3",
-    "bass1": "WeNeedaLittleChristmasSATBBassPredominantarrMarkHayes.mp3",
-    "bass2": "WeNeedaLittleChristmasSATBBassPredominantarrMarkHayes.mp3",
-    "soprano1": "WeNeedaLittleChristmasSATBSoprano1PredominantarrMarkHayes.mp3",
-    "soprano2": "WeNeedaLittleChristmasSATBSoprano2PredominantarrMarkHayes.mp3",
-    "tenor1": "WeNeedaLittleChristmasSATBTenorPredominantarrMarkHayes.mp3",
-    "tenor2": "WeNeedaLittleChristmasSATBTenorPredominantarrMarkHayes.mp3"
-  },
-  "Where the Light Begins": {
-    "alto1": "WheretheLightBeginsSATBAltoPredominantSusanLaBarr.mp3",
-    "alto2": "WheretheLightBeginsSATBAltoPredominantSusanLaBarr.mp3",
-    "balancedvoices": "WheretheLightBeginsSATBBalancedVoicesSusanLaBarr.mp3",
-    "bass1": "WheretheLightBeginsSATBBass1PredominantSusanLaBarr.mp3",
-    "bass2": "WheretheLightBeginsSATBBass2PredominantSusanLaBarr.mp3",
-    "soprano1": "WheretheLightBeginsSATBSopranoPredominantSusanLaBarr.mp3",
-    "soprano2": "WheretheLightBeginsSATBSopranoPredominantSusanLaBarr.mp3",
-    "tenor1": "WheretheLightBeginsSATBTenorPredominantSusanLaBarr.mp3",
-    "tenor2": "WheretheLightBeginsSATBTenorPredominantSusanLaBarr.mp3"
+  "Frost7_ChooseSomethingLikeAStar": {
+    "alto1": "Frost7ChooseSomethingLikeAStarAltDom.mp3",
+    "alto2": "Frost7ChooseSomethingLikeAStarAltDom.mp3",
+    "balancedvoices": "Frost7ChooseSomethingLikeAStarBal.mp3",
+    "bass1": "Frost7ChooseSomethingLikeAStarBas1Dom.mp3",
+    "bass2": "Frost7ChooseSomethingLikeAStarBas2Dom.mp3",
+    "soprano1": "Frost7ChooseSomethingLikeAStarSopDom.mp3",
+    "soprano2": "Frost7ChooseSomethingLikeAStarSopDom.mp3",
+    "tenor1": "Frost7ChooseSomethingLikeAStarTenDom.mp3",
+    "tenor2": "Frost7ChooseSomethingLikeAStarTenDom.mp3"
   }
 }

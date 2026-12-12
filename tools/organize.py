@@ -74,9 +74,15 @@ def clean_file_name(fn: str) -> str:
     return "".join(c for c in fn[:-4] if c.isalnum()) + ".mp3"
 
 
-TOP_PATTERN = re.compile("^([^-]*) - ([^-]*) - ([^-]*).mp3$")
-PART_PATTERN = re.compile("^(alto|baritone|bass|tenor|soprano|descant|solo) (1 |2 |3 |sol[oi] |)(muted|predominant)$")
+TOP_PATTERN = re.compile("^([^-]*)-([^-]*).mp3$")
+PART_PATTERN = re.compile("^(alt|alto|baritone|bas|bass|ten|tenor|sop|soprano|desc|descant|solo) ?(1|1a|2|3|sol[oi]|) ?(dom|mute|muted|predominant)$")
 
+PART_MAP = {
+    "alt": "alto",
+    "bas": "bass",
+    "sop": "soprano",
+    "ten": "tenor",
+}
 
 class PartInfo:
     """What part(s) does a recording apply to?
@@ -95,9 +101,10 @@ class PartInfo:
     """
 
     def __init__(self, part: str, high_low: str, solo: str | None):
-        if part == "descant":  # TODO - figure out a cleaner way to handle this
+        if part in ["desc", "descant"]:  # TODO - figure out a cleaner way to handle this
             part = "all"
             solo = "Descant"
+        part = PART_MAP.get(part, part)
         if part not in ["all", "alto", "bass", "tenor", "soprano"]:
             raise ValueError(f"unknown part: {part!r}")
         if high_low not in ["both", "upper", "lower"]:
@@ -140,6 +147,11 @@ def part_from_part_str(part_str: str) -> PartInfo | None:
     >>> part_from_part_str("Soprano 1 Muted")
     >>> part_from_part_str("Soprano 1 Predominant")
     PartInfo('soprano', 'upper', None)
+    >>> part_from_part_str("Sop1Dom")
+    PartInfo('soprano', 'upper', None)
+    >>> part_from_part_str("Sop1aDom")
+    >>> part_from_part_str("SopDom")
+    PartInfo('soprano', 'both', None)
     >>> part_from_part_str("Descant Predominant")
     PartInfo('all', 'both', 'Descant')
     >>> part_from_part_str("Bass soli Predominant")
@@ -148,9 +160,9 @@ def part_from_part_str(part_str: str) -> PartInfo | None:
     # TODO - clean up
     if part_str == "Solo Predominant":  # TODO - clean up
         return PartInfo("all", "both", "Solo")
-    elif part_str == "Balanced Voices":
+    elif part_str in ["Bal", "Balanced Voices"]:
         return PartInfo("all", "both", None)
-    elif part_str == "Accompaniment Track":
+    elif part_str in ["Acc", "Accompaniment Track"]:
         return None
     else:
         m2 = PART_PATTERN.match(part_str.lower())
@@ -159,18 +171,20 @@ def part_from_part_str(part_str: str) -> PartInfo | None:
         part, high_low, volume = m2.groups()
         if part == "baritone":
             part = "bass"
-        if volume == "muted": 
+        if volume in ["mute","muted"]: 
             return None  # TODO: soli
         elif volume == "descant" or part == "solo":
             return PartInfo(part, "both", f"{part} {high_low.strip()}")
-        elif volume == "predominant":
-            if high_low == "1 ":
+        elif volume in ["dom", "predominant"]:
+            if high_low == "1":
                 return PartInfo(part, "upper", None)
-            elif high_low == "2 ":
+            elif high_low == "1a":
+                return None # TODO: what is this?
+            elif high_low == "2":
                 return PartInfo(part, "lower", None)
             elif high_low == "":
                 return PartInfo(part, "both", None)
-            elif high_low == "solo " or high_low == "soli ":
+            elif high_low == "solo" or high_low == "soli":
                 return PartInfo(part, "both", f"{part} {high_low.strip()}")
             else:
                 raise ValueError(f"Do not understand part info (high_low): {part_str!r}")
@@ -213,11 +227,21 @@ class SongInfo:
         return f"{self.song_name} {self.part._solo}"
 
 
-def get_songs(all_files_folder):
+def get_songs(root_folder):
     """Yields SongInfo objects for each file in the folder that maps to a part we care about.
     """
-    for file in all_files_folder.iterdir():
+    def song_files(folder):
+        for p in folder.iterdir():
+            if p.is_dir():
+                print("   dir", p)
+                yield from song_files(p)
+            else:
+                yield p
+        
+    for file in song_files(root_folder):
+        print(file)
         song_info = SongInfo(file)
+        print("   ", song_info.part)
         if song_info.part is not None:
             yield song_info
 
@@ -239,6 +263,7 @@ def main():
         
     music_folder = Path(MUSIC_FOLDER)
     all_files_folder = music_folder.joinpath("AllFiles")
+    by_piece_folder = music_folder.joinpath("ByPiece")
     to_upload_folder = Path(TO_UPLOAD_FOLDER)
     to_chorus_connection_folder = Path(TO_CHORUS_CONNECTION_FOLDER)
     
@@ -257,7 +282,7 @@ def main():
     # Process all songs
     song_to_parts = defaultdict(dict)
     solo_to_file = {}
-    for song in get_songs(all_files_folder):
+    for song in get_songs(by_piece_folder):   # use all_files_folder if wanted
         # Build song data
         if song.part.solo:
             solo_to_file[song.solo_name] = song.clean_name
