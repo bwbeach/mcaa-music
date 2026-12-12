@@ -186,7 +186,7 @@ def main():
         # Make one player page for each song
 
         for song in songs:
-            if song.html_file_name_for_part(voice_part):
+            if song.has_part(voice_part):
                 player_data = {
                     "player_title": song.pretty_name,
                     "player_subtitle": voice_part.pretty_name,

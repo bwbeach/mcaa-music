@@ -71,6 +71,8 @@ The program `sync_up.py` copies the files up to the to the `mcaa-music` bucket i
 Starting in 2026, the folder "0 - ALL Files from Chorus Connection" is synced to `music/AllFiles`,
 which then goes to `AllFiles` in R2.
 
+For Spring of 2027, there is no "All Files" folder, so I'm going back to pulling from "ByPiece".
+
 ### Generating `songs.json`
 
 Run by hand after copying music.
